@@ -86,7 +86,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>PixelBoard</h1>
+        <h1>PixelBoard 2.0</h1>
         <div className="status">
           <span className={`dot ${connected ? 'online' : 'offline'}`} />
           <span>{connected ? 'Conectado' : 'Desconectado'}</span>
